@@ -10,8 +10,10 @@ Ziele, Zielgruppe, Mission Statement und offene Entscheide stehen in `docs/ziele
 
 ## Fallstricke
 
-- Öffentliches Repo: vor jedem Push Eric fragen (DS-68). Die erste Veröffentlichung, Domain und Hosting entscheidet
-  Eric.
+- Öffentliches Repo: vor jedem Push Eric fragen (DS-68). Ein Push auf `main` beim Remote `github` geht sofort live auf
+  selbstverleih.ch, `origin` ist nur das eigene Bare-Repo.
+- Projektdokumente, die nicht auf die Seite gehören, stehen in `exclude` in `_config.yml`, sonst liefert GitHub Pages
+  sie mit aus.
 - Keine Rechtsberatung: Jede rechtliche Aussage auf der Seite nennt Quelle (Gesetz und Artikel, Weisung) und Stand,
   Unsicheres ist markiert. Grund: Leser handeln danach.
 - Keine echten Daten der GmbH und keine Angaben über Dritte. Profile erst nach Erics Entscheid (`docs/ziele.md`).
