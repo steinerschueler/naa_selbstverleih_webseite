@@ -56,10 +56,10 @@ mich dafür ein, dass das einfacher, günstiger und fairer wird.
 ## Entschieden
 
 - **Domain:** selbstverleih.ch, am 19.12.2026 bei Infomaniak auf Eric persönlich registriert, bezahlt bis 17.12.2036.
-  Dazu gehört eine kostenlose E-Mail-Adresse (Infomaniak Starter) für die Kontaktadresse, noch nicht eingerichtet.
-- **Hosting:** GitHub Pages wie bei nhw_webseite. Die Domain wird bei GitHub verifiziert, bevor die DNS-Einträge bei
-  Infomaniak gesetzt werden, damit niemand sie für eine fremde Seite beanspruchen kann. Die erste Veröffentlichung gibt
-  Eric frei.
+  Dazu gehört das kostenlose Postfach `kontakt@selbstverleih.ch` (Infomaniak Starter), die Kontaktadresse der Seite.
+- **Hosting:** GitHub Pages wie bei nhw_webseite, gratis. Die Domain wird bei GitHub verifiziert, bevor die
+  DNS-Einträge bei Infomaniak gesetzt werden, damit niemand sie für eine fremde Seite beanspruchen kann. Die erste
+  Veröffentlichung gibt Eric frei.
 - **Lizenz:** MIT für den Code, CC BY-SA 4.0 für Texte und Vertragsvorlagen, damit andere sie weitergeben und
   verbessern dürfen. Details in `LICENSE`.
 

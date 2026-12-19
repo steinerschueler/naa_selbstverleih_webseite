@@ -1,0 +1,9 @@
+# GitHub Pages builds this repo with Jekyll. Serve only the website files,
+# not the project documents.
+exclude:
+  - AGENTS.md
+  - CLAUDE.md
+  - README.md
+  - SECURITY.md
+  - docs/
+  - npf.toml
