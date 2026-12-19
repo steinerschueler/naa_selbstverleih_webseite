@@ -1,0 +1,132 @@
+/* Shared base styles for every page. Inline styles are not allowed by the CSP. */
+
+:root {
+  --text: #1d2321;
+  --text-leise: #56605c;
+  --grund: #fbfaf7;
+  --akzent: #2f6b55;
+  --linie: #d9ddd6;
+  --breite: 42rem;
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text: #e8ebe6;
+    --text-leise: #a9b2ad;
+    --grund: #161a18;
+    --akzent: #8cc7ad;
+    --linie: #333a36;
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--grund);
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.6;
+}
+
+.kopf,
+main,
+.fuss {
+  max-width: var(--breite);
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+.kopf {
+  padding-top: 3rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid var(--linie);
+}
+
+.marke {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--akzent);
+}
+
+.unterzeile {
+  margin: 0.25rem 0 0;
+  color: var(--text-leise);
+}
+
+h1,
+h2 {
+  line-height: 1.25;
+  margin: 2.5rem 0 1rem;
+}
+
+h1 {
+  font-size: 1.9rem;
+}
+
+h2 {
+  font-size: 1.4rem;
+}
+
+.hinweis {
+  margin: 2rem 0 0;
+  padding: 0.75rem 1rem;
+  border-left: 3px solid var(--akzent);
+  background: color-mix(in srgb, var(--akzent) 8%, transparent);
+}
+
+.einleitung {
+  font-size: 1.15rem;
+}
+
+.grundsaetze {
+  padding-left: 1.2rem;
+}
+
+.grundsaetze li {
+  margin-bottom: 0.75rem;
+}
+
+.teile dt {
+  font-weight: 700;
+  margin-top: 1rem;
+}
+
+.teile dd {
+  margin: 0.15rem 0 0;
+  color: var(--text-leise);
+}
+
+.fuss {
+  margin-top: 3rem;
+  padding-top: 1rem;
+  padding-bottom: 3rem;
+  border-top: 1px solid var(--linie);
+  color: var(--text-leise);
+  font-size: 0.9rem;
+}
+
+a {
+  color: var(--akzent);
+}
+
+.sprunglink {
+  position: absolute;
+  left: -999px;
+  top: 0.5rem;
+}
+
+.sprunglink:focus {
+  left: 0.5rem;
+  padding: 0.5rem 0.75rem;
+  background: var(--grund);
+  border: 2px solid var(--akzent);
+}

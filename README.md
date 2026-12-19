@@ -6,7 +6,9 @@ Die Webseite selbstverleih.ch unterstützt Menschen in der Schweiz, die sich üb
 
 ## Benutzung
 
-Die Seite öffnen: `index.html`.
+Die Seite lokal öffnen: `index.html` im Browser, ohne Server. Sie ist noch nicht veröffentlicht.
+
+Ziele, Zielgruppe, Mission Statement und offene Entscheide: [docs/ziele.md](docs/ziele.md).
 
 ## Entwicklung
 
