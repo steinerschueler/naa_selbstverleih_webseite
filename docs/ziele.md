@@ -53,24 +53,30 @@ mich dafür ein, dass das einfacher, günstiger und fairer wird.
 - **Offen für alle, die hier arbeiten.** Auch für Menschen ohne Schweizer Pass.
 - **Offene Werkzeuge.** Was hier angeboten wird, ist Open Source, werbefrei und ohne Abo.
 
+## Entschieden
+
+- **Domain:** selbstverleih.ch, am 19.12.2026 bei Infomaniak auf Eric persönlich registriert, bezahlt bis 17.12.2036.
+  Dazu gehört eine kostenlose E-Mail-Adresse (Infomaniak Starter) für die Kontaktadresse, noch nicht eingerichtet.
+- **Hosting:** GitHub Pages wie bei nhw_webseite. Die Domain wird bei GitHub verifiziert, bevor die DNS-Einträge bei
+  Infomaniak gesetzt werden, damit niemand sie für eine fremde Seite beanspruchen kann. Die erste Veröffentlichung gibt
+  Eric frei.
+- **Lizenz:** MIT für den Code, CC BY-SA 4.0 für Texte und Vertragsvorlagen, damit andere sie weitergeben und
+  verbessern dürfen. Details in `LICENSE`.
+
 ## Offene Entscheide
 
 1. **Form des Vorhabens:** persönlich, Verein, Stiftung oder politisch. Vorschlag: persönlich starten und die Seite so
    bauen, dass ein späterer Wechsel nur Impressum und «Über mich» betrifft. Ein Verein passt, sobald Mitstreitende da
    sind, er kostet wenig und kann politisch auftreten. Eine Stiftung braucht Vermögen, Notariat und Aufsicht und passt
    schlecht zur Forderung nach geringen Kosten.
-2. **Domain:** Ist selbstverleih.ch registriert, und auf wen?
-3. **Hosting:** Vorschlag GitHub Pages wie bei nhw_webseite. Die erste Veröffentlichung gibt Eric frei.
-4. **Lizenz:** Vorschlag MIT für den Code und CC BY-SA 4.0 für Texte und Vertragsvorlagen, damit andere sie weitergeben
-   und verbessern dürfen.
-5. **Profile:** Vorschlag zuerst ohne Server: Wer ein Profil will, schickt seine Angaben, Eric prüft sie, die Seite
+2. **Profile:** Vorschlag zuerst ohne Server: Wer ein Profil will, schickt seine Angaben, Eric prüft sie, die Seite
    entsteht daraus statisch. Die Seite bleibt ohne Eingaben (Exposition 2). Profile mit eigenem Konto brauchen Server,
    Login, Datenschutzerklärung und mehr Schutz (Exposition 3, Grösse `gross`). Eingesandte Angaben sind echte Daten
    Dritter, bis diese sie bewusst veröffentlichen. Wie sie bis dahin aufbewahrt werden und ob sie danach in einem
    öffentlichen Repo liegen dürfen, entscheidet Eric (DS-30).
-6. **Sprachen der Seite:** Deutsch zuerst. Französisch, Italienisch und Englisch, das vielen ohne Schweizer Pass hilft,
+3. **Sprachen der Seite:** Deutsch zuerst. Französisch, Italienisch und Englisch, das vielen ohne Schweizer Pass hilft,
    später.
-7. **Sexarbeit:** Vor einem Kapitel rechtlich abklären, ob und wie Selbstverleih dort zulässig ist, und Fachstellen
+4. **Sexarbeit:** Vor einem Kapitel rechtlich abklären, ob und wie Selbstverleih dort zulässig ist, und Fachstellen
    beiziehen. Profile in solchen Branchen nur mit Schutz vor Outing, etwa unter Pseudonym, oder gar nicht.
 
 ## Reihenfolge (Vorschlag)
