@@ -1,0 +1,12 @@
+# Von copier verwaltet, nicht von Hand ändern.
+_commit: v0.4.0
+_src_path: git+npf-sync:npf_vorlage.git
+art: webseite
+exposition: 2
+groesse: klein
+klasse: oeffentlich
+personendaten: keine
+projektname: naa_selbstverleih_webseite
+sprache: keine
+zweck: Die Webseite selbstverleih.ch unterstützt Menschen in der Schweiz, die sich
+    über ihre eigene Firma selbst verleihen, mit Wissen, Werkzeugen und Austausch.
